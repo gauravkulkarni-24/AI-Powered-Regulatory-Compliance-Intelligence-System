@@ -1,0 +1,35 @@
+# Frontend
+streamlit
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Data Analysis
+pandas
+numpy
+
+# Data Visualization
+plotly
+
+# Machine Learning and Deep Learning
+scikit-learn
+tensorflow
+joblib
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# LLM Integration
+openai
+
+# API Communication
+requests
+httpx
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
